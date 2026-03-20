@@ -1,5 +1,10 @@
 # 💫 About Me:
-Giorgio is a Senior Frontend Developer with nearly 8 years of experience building dynamic, user-focused web applications. <br>Specialized in Angular, he also keeps an eye on other frontend frameworks and technologies, always seeking innovative approaches to problem-solving.<br><br>Beyond coding, Giorgio is deeply involved in the developer community. <br>As a proud Organizer of GDG Roma Città, he fosters knowledge-sharing and collaboration among peers. <br>He enjoys making complex topics more accessible and helping others sharpen their technical skills.<br><br>In his free time he enjoys playing guitar and lifting weights.
+Senior Frontend Engineer with 10+ years of experience building large-scale, production-grade web applications. Specialized in Angular, TypeScript, NgRx, RxJS, and Nx, with a strong focus on component architecture, state management, micro-frontend patterns, and modular monorepos.
+
+Most of my career has been spent in complex, multi-team environments where scalability and maintainability aren't optional. I think about frontend not just as UI delivery, but as a platform: shared libraries, design systems, DX tooling, and architecture that lets teams move fast without breaking each other's work.
+
+Beyond code, I care deeply about the developer community. I'm co-founder of [GDG Roma Città](https://gdg.community.dev/gdg-roma-citta/) and co-organizer of [NgRome](https://ngrome.io/). 
+I write regularly on Angular topics and speak at [conferences](https://sessionize.com/giorgio-galassi/) across Italy and Europe, including DevFest events and NgRome.
 
 
 ## 🌐 Socials:
