@@ -6,6 +6,9 @@ Most of my career has been spent in complex, multi-team environments where scala
 Beyond code, I care deeply about the developer community. I'm co-founder of [GDG Roma Città](https://gdg.community.dev/gdg-roma-citta/) and co-organizer of [NgRome](https://ngrome.io/). 
 I write regularly on Angular topics and speak at [conferences](https://sessionize.com/giorgio-galassi/) across Italy and Europe, including DevFest events and NgRome.
 
+## 🎤 Conference Talks:
+Browse all: [talk demos](https://github.com/giorgiogalassi?tab=repositories&q=talk-demo) · [workshops](https://github.com/giorgiogalassi?tab=repositories&q=workshop)
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ggalassi.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/giorgiogalassi) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@giorgio.galassi) 
 
