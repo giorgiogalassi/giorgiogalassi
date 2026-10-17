@@ -1,10 +1,11 @@
 # 💫 About Me:
-Senior Frontend Engineer with 10+ years of experience building large-scale, production-grade web applications. Specialized in Angular, TypeScript, NgRx, RxJS, and Nx, with a strong focus on component architecture, state management, micro-frontend patterns, and modular monorepos.
+Senior Frontend Engineer with 10+ years building large-scale, production-grade web applications, now working at the intersection of frontend and AI. Angular is my home ground (TypeScript, NgRx, RxJS, Signals, Nx); AI-assisted development is how I work every day.
 
-Most of my career has been spent in complex, multi-team environments where scalability and maintainability aren't optional. I think about frontend not just as UI delivery, but as a platform: shared libraries, design systems, DX tooling, and architecture that lets teams move fast without breaking each other's work.
+I designed and maintain [Agent Squad](https://github.com/giorgiogalassi/agent-squad), an open-source multi-agent workflow that takes work from planning to reviewed pull request, and I use it daily on real projects. I'm focused on where interfaces and AI meet: agentic UIs, LLM-powered features, and the tooling that helps teams adopt AI without trading away quality.
 
-Beyond code, I care deeply about the developer community. I'm co-founder of [GDG Roma Città](https://gdg.community.dev/gdg-roma-citta/) and co-organizer of [NgRome](https://ngrome.io/). 
-I write regularly on Angular topics and speak at [conferences](https://sessionize.com/giorgio-galassi/) across Italy and Europe, including DevFest events and NgRome.
+Most of my career has been spent in complex, multi-team environments where scalability and maintainability aren't optional. I think about frontend as a platform: shared libraries, design systems, DX tooling, and architecture that lets teams move fast without breaking each other's work.
+
+Beyond code, I'm co-founder of [GDG Roma Città](https://gdg.community.dev/gdg-roma-citta/) and co-organizer of [NgRome](https://ngrome.io/), and I write and speak regularly at [conferences](https://sessionize.com/giorgio-galassi/) across Italy and Europe.
 
 ## 🎤 Conference Talks:
 Browse all: [talk demos](https://github.com/giorgiogalassi?tab=repositories&q=talk-demo) · [workshops](https://github.com/giorgiogalassi?tab=repositories&q=workshop)
